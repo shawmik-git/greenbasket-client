@@ -3,7 +3,7 @@
 A smart grocery marketplace and delivery system. Customers shop across local stores, store managers run their
 inventory and orders, and administrators oversee the platform.
 
-**Live URL:** _add after deployment_
+Live site: https://greenbasket-client-red.vercel.app
 
 ## Key features
 - Three-slide animated home page, offers, featured products and FAQ
